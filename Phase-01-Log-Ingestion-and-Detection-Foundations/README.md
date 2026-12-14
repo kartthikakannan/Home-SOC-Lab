@@ -261,8 +261,6 @@ Suggested evidence files for this phase (add only **real, verified screenshots**
 | `screenshots/06-failed-logon-query.png` | SPL search results for Windows Event ID `4625`, if available |
 | `playbook/Phase-01-Playbook.pdf` | Detailed historical Phase 01 build and incident playbook |
 
-Screenshots are **not embedded** in this README because the provided source is a playbook PDF rather than a verified set of original console screenshots. Do not upload passwords, keys, or unredacted private event data.
 
----
 
 **Documentation basis:** *Home SOC Lab Build & Detection Playbook — Phase 01: Log Ingestion & Detection Foundations*, version 1.0, August 2026. This README is a portfolio-oriented representation of the documented historical work. No future-phase roadmap is included.
