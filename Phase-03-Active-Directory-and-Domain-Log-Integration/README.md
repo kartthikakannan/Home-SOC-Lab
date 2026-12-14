@@ -263,6 +263,18 @@ Windows Server AD / Security event
 
 ## 10. Screenshots & Supporting Evidence
 
+### Domain Controller Sign-in
+
+![Windows Server 2022 domain controller sign-in](screenshots/01-domain-controller-signin.png)
+
+### Domain Administrator Group Membership
+
+![Active Directory domain administrator membership](screenshots/02-domain-admin-membership.png)
+
+### Active Directory Authentication Events in Splunk
+
+![Domain authentication events collected in Splunk](screenshots/06-splunk-ad-security-events.png)
+
 The Phase 03 PDF already contains embedded screenshots. Suggested repository paths below are for **separately exported, appropriately redacted copies**, not claims that these standalone image files are present.
 
 | Proposed repository path | Evidence to include |
