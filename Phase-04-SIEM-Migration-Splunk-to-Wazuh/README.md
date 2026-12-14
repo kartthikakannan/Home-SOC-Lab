@@ -354,6 +354,18 @@ slmgr /rearm
 
 ## 10. Screenshots & Supporting Evidence
 
+### Windows 11 Wazuh Agent Registration
+
+![Windows 11 agent registered in Wazuh](screenshots/02-wazuh-endpoints-agent-001.png)
+
+### Endpoint Monitoring Services
+
+![Sysmon64 and WazuhSvc running on Windows 11](screenshots/03-sysmon-services.png)
+
+### Sysmon Event Collection Configuration
+
+![Wazuh agent configured to collect Sysmon events](screenshots/04-sysmon-ossec-config.png)
+
 The original playbook contains the detailed implementation narrative and incident record. For GitHub, add **redacted, genuine screenshots** under `screenshots/` using consistent filenames such as:
 
 | Suggested path | Evidence to capture | Status |
