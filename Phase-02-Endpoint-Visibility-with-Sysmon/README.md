@@ -258,7 +258,37 @@ The endpoint hostname and user above are **historical Phase 02 evidence**; they 
 
 ## 10. Screenshots & Supporting Evidence
 
-Suggested locations for **actual Phase 02 screenshots**, if available. These filenames are placeholders, not claims that the screenshots have been supplied.
+### Sysmon Installation Files
+
+The endpoint contained the Sysmon executable and XML configuration file used for deployment. This screenshot documents the local installation files, not a running service.
+
+![Sysmon installation files and configuration on Windows 11](screenshots/01-sysmon-installation-files.png)
+
+### Sysmon Deployment and Local Event Verification
+
+Sysmon64 v15.21 was installed using the specified XML configuration, and a `Get-WinEvent` query returned process-creation events (Event ID 1) from the Sysmon Operational log.
+
+![Sysmon64 installation and Event ID 1 records in PowerShell](screenshots/02-sysmon-installed-and-local-events.png)
+
+### Sysmon Telemetry in Splunk
+
+Splunk returned **528 matching Sysmon events** in the search shown, including process-creation events from the monitored Windows endpoint. This validates log ingestion for the Sysmon Operational channel at the time of capture.
+
+![Sysmon Operational events ingested and searchable in Splunk](screenshots/03-sysmon-events-ingested-in-splunk.png)
+
+### Encoded PowerShell Test — Raw Event Evidence
+
+A controlled, benign PowerShell command using the `-EncodedCommand` argument produced a Sysmon Event ID 1 record visible in Splunk. The screenshot shows the original event and extracted XML fields. This was a detection-visibility test, not evidence of a real attack.
+
+![Sysmon Event ID 1 for encoded PowerShell in Splunk](screenshots/04-encoded-powershell-raw-event.png)
+
+### Encoded PowerShell Test — Parsed Fields
+
+The Splunk search extracted and displayed the timestamp, computer, user, process image, and command line in a readable table. One matching event appears in this specific search result.
+
+![Parsed encoded PowerShell event fields in Splunk](screenshots/05-encoded-powershell-parsed-fields.png)
+
+
 
 | Proposed repository path | Evidence to include |
 | --- | --- |
@@ -270,7 +300,6 @@ Suggested locations for **actual Phase 02 screenshots**, if available. These fil
 | `screenshots/06-encoded-powershell-detection.png` | Search result showing the harmless test event and extracted context |
 | `playbook/Phase-02-Playbook.pdf` | Original ten-page Phase 02 technical playbook |
 
-Before publishing, remove passwords, tokens, private identifiers, and unrelated endpoint data from evidence. Do not upload an unreviewed full configuration repository or private logs.
 
 ---
 
