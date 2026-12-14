@@ -219,6 +219,36 @@ sc.exe config SplunkForwarder obj= "LocalSystem"
 
 ## 10. Screenshots & Supporting Evidence
 
+### Splunk Enterprise Startup on Ubuntu
+
+The Splunk startup output shows prerequisite checks and the Splunk server daemon starting.
+
+![Splunk Enterprise startup checks and daemon launch on Ubuntu](screenshots/01-splunk-server-startup.png)
+
+### Splunk Forwarder Receiving Port
+
+Splunk Enterprise was configured to receive forwarded data on TCP port 9997.
+
+![Splunk receiving configuration with TCP port 9997 enabled](screenshots/02-splunk-receiving-port-9997.png)
+
+### Windows 11 Universal Forwarder Setup
+
+The installer was configured to use an on-premises Splunk Enterprise instance. This image shows setup options rather than completed installation.
+
+![Splunk Universal Forwarder setup options on Windows 11](screenshots/03-windows-universal-forwarder-setup.png)
+
+### Forwarder Service Configuration Verification
+
+The Windows Service Control `sc.exe qc SplunkForwarder` output shows the service executable path and automatic startup configuration.
+
+![SplunkForwarder Windows service configuration query](screenshots/04-splunk-forwarder-service-configuration.png)
+
+### Windows System Events Indexed in Splunk
+
+A Splunk search for `index=main` returned five events, including Windows System event records from a Windows endpoint. This screenshot supports successful log ingestion.
+
+![Windows System events indexed and visible in Splunk search results](screenshots/05-windows-system-events-in-splunk.png)
+
 Suggested evidence files for this phase (add only **real, verified screenshots**, with credentials and sensitive details removed):
 
 | Proposed repository path | Evidence to include |
