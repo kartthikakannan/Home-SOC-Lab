@@ -275,7 +275,7 @@ Windows Server AD / Security event
 
 ![Domain authentication events collected in Splunk](screenshots/06-splunk-ad-security-events.png)
 
-The Phase 03 PDF already contains embedded screenshots. Suggested repository paths below are for **separately exported, appropriately redacted copies**, not claims that these standalone image files are present.
+
 
 | Proposed repository path | Evidence to include |
 | --- | --- |
@@ -287,7 +287,7 @@ The Phase 03 PDF already contains embedded screenshots. Suggested repository pat
 | `screenshots/06-splunk-ad-security-events.png` | Phase 03 PDF Figure 3 (page 9): indexed Security event results, including 4672 |
 | `playbook/Phase-03-Playbook.pdf` | Original ten-page Phase 03 technical playbook |
 
-Before publishing, review screenshots and logs for passwords, activation/license IDs, keys, tokens, user-identifying data, and anything not intended for public sharing. The example lab addresses and accounts in this README are **historical test environment values**.
+
 
 ---
 
