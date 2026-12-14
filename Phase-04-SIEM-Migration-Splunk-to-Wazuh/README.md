@@ -377,6 +377,5 @@ The original playbook contains the detailed implementation narrative and inciden
 | `screenshots/05-threat-hunting-sysmon-222-hits.png` | 222 matching Sysmon alerts with rule identifiers | Verified in project |
 | `screenshots/06-splunk-uninstall-verification.png` | Forwarder removed while Wazuh and Sysmon remain running | Verified in project |
 
-**Privacy and reproducibility:** Do not upload password reset output, generated credentials, certificates, private keys, Windows activation identifiers, or personal details. These screenshot paths are **suggested placeholders**, not claims that the files are already present in this repository. A public sample `ossec.conf` should contain only the sanitized Sysmon block, not a full credential-bearing configuration.
 
 **Supporting playbook:** `Kartthika_Kannan_SOC_Lab_Playbook_Phase04.pdf` (11-page technical source; Phase 04 marked **In Progress**).
